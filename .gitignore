@@ -1,0 +1,4 @@
+legacy
+.env
+tmp*
+.DS_Store
